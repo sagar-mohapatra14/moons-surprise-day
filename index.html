@@ -411,26 +411,34 @@
 
     .story-image img{
 
-  width:500px;
-  max-width:100%;
-  height:auto;
-
-  display:block;
-
-  border:5px solid red;
+  width:100%;
 
   border-radius:30px;
+
+  transform:
+  rotateY(-8deg)
+  rotateX(5deg);
+
+  transition:0.6s ease;
+
+  box-shadow:
+  0 30px 60px rgba(0,0,0,0.5),
+  0 0 30px rgba(255,105,180,0.25);
 
 }
 
     .story-image img:hover{
 
-      transform:
-      rotateY(0deg)
-      rotateX(0deg)
-      scale(1.03);
+  transform:
+  rotateY(0deg)
+  rotateX(0deg)
+  scale(1.05);
 
-    }
+  box-shadow:
+  0 40px 80px rgba(0,0,0,0.6),
+  0 0 50px rgba(255,105,180,0.45);
+
+}
 
     /* GALLERY */
 
